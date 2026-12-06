@@ -7,3 +7,4 @@
 *.dylib
 *.log
 
+.DS_Store
